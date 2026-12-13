@@ -1,1 +1,4 @@
-
+# Flow Matching materials
+1. https://github.com/facebookresearch/flow_matching
+2. DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control
+3. (Introduction to Flow Matching and Diffusion Models 2026)[https://diffusion.csail.mit.edu/2026/index.html]
