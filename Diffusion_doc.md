@@ -5,7 +5,7 @@
 4. https://web.stanford.edu/class/ee367/slides/lecture12.pdf        
 5. [CME 296 - Diffusion & Large Vision Models](https://cme296.stanford.edu/)      
 
-# Diffusion transformer (replaces U-Net backbone with transformer for diffusion models)
+# Diffusion transformer (replaces U-Net backbone with transformer for image generation using diffusion models)
 1. [Scalable Diffusion Models with Transformers](https://arxiv.org/pdf/2212.09748)
 2. https://www.youtube.com/watch?v=aSLDXdc2hkk  
 
